@@ -7,7 +7,7 @@
   </a>
 </p>
 
-<h3 align="center">Every library Apache Cassandra® needs, rebuilt from source, checked, signed and kept patched.</h3>
+<h3 align="center">Every library Enterprise Data Labs projects need, rebuilt from source, checked, signed and kept patched.</h3>
 
 <p align="center">
   <img alt="Built from source" src="https://img.shields.io/badge/built-from%20source-D8572A?style=flat-square&labelColor=3A3D42">
@@ -30,8 +30,9 @@
 ## What this is
 
 This is where Enterprise Data Labs builds its dependencies. Each repository here mirrors one open
-source library that Apache Cassandra uses, and in time every library *those* libraries use, down to
-the build tools. That way each one can be built from source, checked and patched by us.
+source library that our projects use, starting with Apache Cassandra®, and in time every library
+*those* libraries use, down to the build tools. That way each one can be built from source, checked
+and patched by us.
 
 Mirrors arrive here as each library is built. Everything else lives in the main
 [Enterprise Data Labs](https://github.com/Enterprisedatalab) organisation.
