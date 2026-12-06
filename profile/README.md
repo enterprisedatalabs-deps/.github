@@ -10,12 +10,12 @@
 <h3 align="center">Every library Apache Cassandra® needs, rebuilt from source, checked, signed and kept patched.</h3>
 
 <p align="center">
-  <img alt="Built from source" src="https://img.shields.io/badge/built-from%20source-26282C?style=flat-square">
-  <img alt="Two builds, compared byte for byte" src="https://img.shields.io/badge/builds-compared%20byte%20for%20byte-26282C?style=flat-square">
-  <img alt="Signed with OpenPGP and Sigstore" src="https://img.shields.io/badge/signed-OpenPGP%20%2B%20Sigstore-26282C?style=flat-square">
-  <img alt="SBOM in CycloneDX and SPDX" src="https://img.shields.io/badge/SBOM-CycloneDX%20%2B%20SPDX-26282C?style=flat-square">
-  <img alt="SLSA build provenance" src="https://img.shields.io/badge/provenance-SLSA-26282C?style=flat-square">
-  <img alt="Status: early days" src="https://img.shields.io/badge/status-early%20days-D8572A?style=flat-square">
+  <img alt="Built from source" src="https://img.shields.io/badge/built-from%20source-D8572A?style=flat-square&labelColor=3A3D42">
+  <img alt="Two builds, compared byte for byte" src="https://img.shields.io/badge/builds-compared%20byte%20for%20byte-D8572A?style=flat-square&labelColor=3A3D42">
+  <img alt="Signed with OpenPGP and Sigstore" src="https://img.shields.io/badge/signed-OpenPGP%20%2B%20Sigstore-D8572A?style=flat-square&labelColor=3A3D42">
+  <img alt="SBOM in CycloneDX and SPDX" src="https://img.shields.io/badge/SBOM-CycloneDX%20%2B%20SPDX-D8572A?style=flat-square&labelColor=3A3D42">
+  <img alt="SLSA build provenance" src="https://img.shields.io/badge/provenance-SLSA-D8572A?style=flat-square&labelColor=3A3D42">
+  <img alt="Status: early days" src="https://img.shields.io/badge/status-early%20days-6E7681?style=flat-square&labelColor=3A3D42">
 </p>
 
 <p align="center">
