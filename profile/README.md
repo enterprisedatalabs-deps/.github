@@ -29,8 +29,8 @@
 
 ## What this is
 
-This is where Enterprise Data Labs builds its dependencies. Each repository here mirrors one open
-source library that Apache Cassandra uses, and in time every library *those* libraries use, down to
+This is where Enterprise Data Labs (EDL) builds its dependencies. Each repository here mirrors one open
+source library that EDL uses, and in time every library *those* libraries use, down to
 the build tools. That way each one can be built from source, checked and patched by us.
 
 Mirrors arrive here as each library is built. Everything else lives in the main
