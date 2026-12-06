@@ -7,7 +7,7 @@
   </a>
 </p>
 
-<h3 align="center">Every library Apache Cassandra® needs, rebuilt from source, checked, signed and kept patched.</h3>
+<h3 align="center">Every library Enterprise Data Labs project need, rebuilt from source, checked, signed and kept patched.</h3>
 
 <p align="center">
   <img alt="Built from source" src="https://img.shields.io/badge/built-from%20source-D8572A?style=flat-square&labelColor=3A3D42">
